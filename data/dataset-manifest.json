@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "dataset_version": "2026-11-30-1210",
-  "generated_at": "2026-11-30T04:13:02.667824+00:00",
+  "dataset_version": "2026-11-30-1511",
+  "generated_at": "2026-11-30T07:14:02.495610+00:00",
   "taxonomy_version": "oip-visual-v2",
   "selection": "full public corpus; labeling process tables excluded",
   "release_repo": "NanmiCoder/open-image-prompts",
   "db": {
     "asset": "prompts.db.gz",
-    "tag": "dataset-2026-11-30-1210",
-    "sha256": "a7bb6754c1d71ee70c0b24a4fc3c5269276e82153c6db234f1e81beb9b03a59d",
-    "bytes": 157850712,
+    "tag": "dataset-2026-11-30-1511",
+    "sha256": "6e6e845fb3aa786636bee50534b977f1df49d7a3f4cb7291193d3d8dba0de805",
+    "bytes": 157971502,
     "counts": {
-      "prompts": 24530,
-      "images": 40344,
-      "videos": 3199,
-      "translations": 48756,
-      "prompt_labels": 284252,
-      "media_labels": 456589,
+      "prompts": 24543,
+      "images": 40355,
+      "videos": 3204,
+      "translations": 48780,
+      "prompt_labels": 284387,
+      "media_labels": 456711,
       "taxonomy_labels": 185
     }
   },
