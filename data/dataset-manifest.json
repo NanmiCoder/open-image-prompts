@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "dataset_version": "2026-12-04-1500",
-  "generated_at": "2026-12-04T07:04:25.915826+00:00",
+  "dataset_version": "2026-12-05-1235",
+  "generated_at": "2026-12-05T04:41:49.529133+00:00",
   "taxonomy_version": "oip-visual-v2",
   "selection": "full public corpus; labeling process tables excluded",
   "release_repo": "NanmiCoder/open-image-prompts",
   "db": {
     "asset": "prompts.db.gz",
-    "tag": "dataset-2026-12-04-1500",
+    "tag": "dataset-2026-12-05-1235",
     "sha256": "5f03db449f476ebb7926e683d681e5cdba24fd6667c5d9b884b07fc70f1758f2",
     "bytes": 159732237,
     "counts": {
