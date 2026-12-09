@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "dataset_version": "2026-12-09-1811",
-  "generated_at": "2026-12-09T10:13:30.315779+00:00",
+  "dataset_version": "2026-12-09-2109",
+  "generated_at": "2026-12-09T13:12:07.062073+00:00",
   "taxonomy_version": "oip-visual-v2",
   "selection": "full public corpus; labeling process tables excluded",
   "release_repo": "NanmiCoder/open-image-prompts",
   "db": {
     "asset": "prompts.db.gz",
-    "tag": "dataset-2026-12-09-1811",
-    "sha256": "f42c3a45c3b68515d453beec1fae886d8635661936eab2cb29a332c9b3a9be09",
-    "bytes": 160647227,
+    "tag": "dataset-2026-12-09-2109",
+    "sha256": "a0cd32d949025e6f78da24094adc16e53f19e586f49c3c37da90ee3c51025ef6",
+    "bytes": 160692535,
     "counts": {
-      "prompts": 24852,
-      "images": 40829,
-      "videos": 3317,
-      "translations": 49338,
-      "prompt_labels": 287548,
-      "media_labels": 460847,
+      "prompts": 24858,
+      "images": 40834,
+      "videos": 3319,
+      "translations": 49350,
+      "prompt_labels": 287617,
+      "media_labels": 460904,
       "taxonomy_labels": 185
     }
   },
@@ -143,14 +143,14 @@
     },
     {
       "asset": "images-2026-12.tar.gz",
-      "tag": "dataset-2026-12-09-1811",
-      "sha256": "2fcb62ad107a408a9e9819a445f03a63bf47ad1bd2474589d8a2ed3bf3b11dfe",
-      "bytes": 78279580,
-      "files": 372,
-      "signature": "9d94c3883fb6fbd155a1b8504bdb7da1c37ea3262e6e425aa0c52d7b71a5f3ac"
+      "tag": "dataset-2026-12-09-2109",
+      "sha256": "499f4117e57d9da80ef547e22b0f29d9ad71dd68090a7f964796e4215f1090b5",
+      "bytes": 79009475,
+      "files": 377,
+      "signature": "7eeee15a337ab7dbc8960df323f2721dbda132768db372827ce3fd78b8f88f99"
     }
   ],
-  "images_total": 35321,
+  "images_total": 35326,
   "video_packs": [],
   "videos_total": 0
 }
