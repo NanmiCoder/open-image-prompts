@@ -1,15 +1,15 @@
 {
-  "dataset_version": "2026-12-16-0300",
+  "dataset_version": "2026-12-16-0613",
   "taxonomy_version": "oip-visual-v2",
   "selection": "full public corpus; labeling process tables excluded",
   "counts": {
-    "prompts": 25020,
-    "images": 41135,
-    "videos": 3357,
-    "translations": 49608,
-    "prompt_labels": 289074,
-    "media_labels": 463486,
+    "prompts": 25035,
+    "images": 41158,
+    "videos": 3361,
+    "translations": 49638,
+    "prompt_labels": 289248,
+    "media_labels": 463758,
     "taxonomy_labels": 185
   },
-  "db_sha256": "a4c06e5a208ede22ac5a612ee425660caca46871abc3d02c5941a36a7961ac8f"
+  "db_sha256": "5b0f5b87864ea02b074d1f7defc3155220442b9ab9ab5c9a548230581b5a395b"
 }
