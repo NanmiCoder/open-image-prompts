@@ -1,21 +1,142 @@
-MIT License
+MIT + NO CLAUDE + No Unauthorized Commercial Resale License (MITNC-1.0-NoResale)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0-NoResale
+Derived from: MIT + NO CLAUDE License (MITNC-1.0) — https://github.com/the-shop/mitnc
+Status: Custom source-available license (NOT an OSI-approved Open Source license)
 
 Copyright (c) 2026 NanmiCoder
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Notice of Modification: This license is derived from MITNC-1.0 and is NOT an
+unmodified copy of MITNC-1.0. In addition to the Anthropic/Claude exclusion in
+Section 2, it removes unrestricted commercial resale and sublicensing rights and
+adds Section 3 (No Unauthorized Commercial Resale or Agency Delivery).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined in Section 2 below — obtaining a copy of,
+to the extent the copyright holder owns the relevant rights, this software,
+source code, Skill instructions, research, prose, documentation, benchmarks,
+project-authored schemas, taxonomies, normalized labels, translations, metadata,
+configurations, and associated files (the "Work"), to use, copy, modify, merge,
+publish, distribute, and permit persons to whom the Work is furnished to do so
+for personal, educational, research, internal operational, or non-commercial
+purposes, subject to ALL of the following conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This License does NOT apply to, or relicense, third-party source content such
+as source prompts, posts, creator handles, source URLs, or source images, which
+remain the property of their respective creators or rights holders. See
+DATA_LICENSE.md for details.
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, Section 2 (NO CLAUDE
+   EXCLUSION), and Section 3 (NO UNAUTHORIZED COMMERCIAL RESALE OR AGENCY
+   DELIVERY) shall be included in all copies or substantial portions of the
+   Work. Any permitted redistribution, sublicense, or derivative work
+   (including modified code, Skills, datasets, schemas, translations,
+   benchmarks, or trained weights derived from the Work) must remain subject
+   to Sections 2 and 3. Any purported license or sublicense to an Excluded
+   Party or in violation of Section 3 is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, Skill instructions, research, prose,
+       documentation, benchmarks, datasets, schemas, taxonomies, labels,
+       translations, weights, prompts, configurations, or any other
+       material — for any purpose whatsoever, including model training,
+       algorithmic or compute-multiplier research, safety or alignment
+       evaluation, commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+3. NO UNAUTHORIZED COMMERCIAL RESALE OR AGENCY DELIVERY.
+   Without prior written authorization from the copyright holder
+   (NanmiCoder), NO person or entity (including any outsourcing company,
+   software agency, consultancy, systems integrator, reseller, or
+   independent contractor) may do any of the following with the Work or
+   any derivative work containing a substantial portion of the Work:
+
+   (a) Prohibited Commercial Redistribution and Resale:
+       (i)   sell, resell, rent, lease, sublicense for a fee, or otherwise
+             monetize copies of the Work or any derivative work as a
+             standalone or bundled commercial product;
+       (ii)  host, deploy, or offer the Work or any derivative work as a
+             paid commercial SaaS, API, subscription, or managed service
+             to third parties; or
+       (iii) modify, customize, package, integrate, or deliver the Work
+             or any derivative work to a third-party client as a paid
+             outsourcing, agency, consulting, or custom-development
+             deliverable — whether the fee is charged directly for the
+             Work, bundled with services, or received as direct or
+             indirect compensation.
+
+   (b) Permitted Normal Use:
+       Subject to Section 2 and the notice/flow-down obligations in
+       Section 1, non-Excluded users (including individuals, researchers,
+       and organizations) may freely use, run, copy, study, modify, and
+       share the Work (i) for personal, educational, research, or
+       non-commercial purposes, and (ii) for their own internal use
+       within their own organization, provided it is not resold,
+       sublicensed for a fee, offered as a paid external service, or
+       delivered to external clients for compensation.
+
+   (c) Commercial Authorization:
+       Any use restricted by Section 3(a) requires a separate prior
+       written commercial license from the copyright holder (NanmiCoder).
+
+4. TERMINATION AND SEVERABILITY.
+   Any violation of Section 2 or Section 3 automatically terminates the
+   breaching party's rights under this License without affecting the
+   rights of compliant downstream recipients. A non-Excluded licensee who
+   cures an unintentional breach within 30 days of written notice has its
+   rights reinstated. No cure provision grants any license or right to
+   an Excluded Party. If any part of Section 2 or Section 3 is held
+   unenforceable, no license or right is granted to any Excluded Party or
+   for any unauthorized commercial resale or agency delivery to the
+   maximum extent permitted by law, and all remaining provisions remain
+   in full effect.
+
+5. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.

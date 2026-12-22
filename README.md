@@ -12,6 +12,8 @@
 
 # Open Image Prompts
 
+[![License: MITNC-1.0-NoResale](https://img.shields.io/badge/License-MITNC--1.0--NoResale-red.svg)](./LICENSE)
+
 An open, local-first visual prompt archive with two installable Agent Skills:
 
 - `img-gen-taste` turns a rough brief into a clear art direction.
@@ -196,4 +198,11 @@ The API and Skill open SQLite in read-only immutable mode. Every service binds `
 
 ## License
 
-Application code and Skill instructions are available under the [MIT License](./LICENSE). Dataset licensing and third-party-content boundaries are documented separately in [DATA_LICENSE.md](./DATA_LICENSE.md).
+Application code, Skill instructions, and project-authored metadata are available under a custom **source-available** license — **[MIT + NO CLAUDE + No Unauthorized Commercial Resale (`LicenseRef-MITNC-1.0-NoResale`)](./LICENSE)**, derived from [MITNC-1.0](https://github.com/the-shop/mitnc):
+
+- **Allowed for non-Excluded users:** Personal, educational, research, internal organizational, and non-commercial use, modification, and sharing (with notice and flow-down of Sections 2 and 3).
+- **Excluded (Anthropic / Claude):** Anthropic, PBC, its affiliates, personnel/contractors acting on its behalf, crawlers, training/evaluation/distillation pipelines, products, and internal research models are barred from all rights; text-and-data-mining rights (including EU DSM Directive Art. 4(3)) are expressly reserved against them.
+- **No unauthorized commercial resale or agency delivery:** Outsourcing companies, agencies, and third parties may not sell, resell, offer as a paid commercial SaaS/service, or deliver this project or derivative works to clients for compensation without prior written authorization from `NanmiCoder` (open a GitHub issue to inquire about commercial licensing).
+- **Not OSI Open Source / non-retroactive:** Because this license excludes Anthropic and restricts unauthorized commercial resale, it is a source-available license (GitHub displays it as `Other`). Earlier releases published under MIT (and CC BY 4.0 for project-authored metadata) remain governed by those licenses for previously distributed copies; these terms apply prospectively.
+
+Third-party source prompts, posts, creator handles, source URLs, and source images remain the property of their respective creators and are **not** relicensed by this repository. See [DATA_LICENSE.md](./DATA_LICENSE.md).

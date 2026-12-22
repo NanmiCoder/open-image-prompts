@@ -12,6 +12,8 @@
 
 # Open Image Prompts
 
+[![License: MITNC-1.0-NoResale](https://img.shields.io/badge/License-MITNC--1.0--NoResale-red.svg)](./LICENSE)
+
 一个开源、本地优先的视觉提示词资料库，并提供两个可以安装到智能体中的 Skill：
 
 - `img-gen-taste`：把模糊需求整理成明确的美术方向。
@@ -183,4 +185,11 @@ API 与 Skill 均以只读 immutable 模式打开 SQLite。所有服务默认只
 
 ## 许可证
 
-应用代码与 Skill 指令使用 [MIT License](./LICENSE)。数据许可和第三方内容边界单独记录在 [DATA_LICENSE.md](./DATA_LICENSE.md)。
+应用代码、Skill 指令及项目自产元数据采用自定义 **source-available（源码可见）** 许可证 —— **[MIT + NO CLAUDE + No Unauthorized Commercial Resale（`LicenseRef-MITNC-1.0-NoResale`）](./LICENSE)**，基于 [MITNC-1.0](https://github.com/the-shop/mitnc) 修订：
+
+- **允许正常使用**：非排除方（个人、研究者、团队及企业）可免费用于个人学习、研究、修改、组织内部自用及非商业分享（须保留版权声明与第 2、3 条约束）。
+- **排除 Anthropic / Claude**：明文排除 Anthropic, PBC 及其关联方、代表其行事的人员与承包商、爬虫、训练/蒸馏/评测管线、产品及内部研究模型，并保留包括欧盟 DSM 指令第 4(3) 条在内的文本与数据挖掘（TDM）权利。
+- **禁止未经授权的商业转售与外包交付**：任何外包公司、代理机构或第三方未经版权方 `NanmiCoder` 事先书面授权，不得将本项目或其衍生作品打包出售、转售、作为付费 SaaS/托管服务对外提供，或作为付费外包/定制开发交付物卖给客户（如需商业授权，请通过 GitHub Issue 联系）。
+- **非 OSI 开源且不溯及既往**：由于排除了特定组织并限制未经授权的商业转售，本协议属于 source-available 协议（GitHub 许可证栏会显示为 `Other`）。此前已按 MIT（及项目自产元数据原 CC BY 4.0）发布的旧版本与已分发副本不受影响；本协议仅适用于切换后的版本。
+
+第三方来源提示词、帖子、作者句柄、来源链接与原始图片版权仍归各自创作者所有，**不会被本仓库重新授权**。详见 [DATA_LICENSE.md](./DATA_LICENSE.md)。

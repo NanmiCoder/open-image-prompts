@@ -2,6 +2,8 @@
 name = "open-image-prompts"
 version = "0.1.0"
 description = "Local read-only API and retrieval runtime for Open Image Prompts."
+license = "LicenseRef-MITNC-1.0-NoResale"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = []
 
